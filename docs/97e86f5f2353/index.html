@@ -1,0 +1,1274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[PREVIEW] Votre offre : Jusqu&#39;à -95 € + 1 airfryer offert !*</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="icon" href="../assets/images/gi-keyvisual.svg" type="image/svg+xml">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="viewer-layout">
+        <!-- Main Content -->
+        <div class="viewer-main">
+            <!-- Header -->
+            <header class="viewer-header">
+                <!-- Top bar: controls -->
+                <div class="vh-top-bar">
+                    <a href="../index.html" class="gi-viewer-logo-link">
+                        <img src="../assets/images/logo-getinside.svg" alt="getinside" class="gi-logo-img gi-logo-sm">
+                    </a>
+                    <div class="device-toggle hide-mobile">
+                        <button class="device-btn device-chip" onclick="setMode('mobile')" title="Mobile (1)">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+                                <line x1="12" y1="18" x2="12.01" y2="18"/>
+                            </svg>
+                        </button>
+                        <button class="device-btn device-chip" onclick="setMode('tablet')" title="Tablet (2)">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="4" y="2" width="16" height="20" rx="2" ry="2"/>
+                                <line x1="12" y1="18" x2="12.01" y2="18"/>
+                            </svg>
+                        </button>
+                        <button class="device-btn device-chip active" onclick="setMode('desktop')" title="Desktop (3)">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                                <line x1="8" y1="21" x2="16" y2="21"/>
+                                <line x1="12" y1="17" x2="12" y2="21"/>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="viewer-toolbar">
+                        <button class="btn btn-secondary" onclick="toggleHighlightLinks()"
+                            title="Highlight all links (H)">
+                            <span id="highlightBtnText">Show Links</span>
+                        </button>
+                        <button class="btn btn-secondary" onclick="downloadEmailZip()" title="Download Email (D)">
+                            Download
+                        </button>
+                        <button class="btn btn-secondary" id="shortcutBtn" onclick="toggleShortcuts()" title="Keyboard Shortcuts (?)">?</button>
+                    </div>
+
+                    <span class="crm-badge" data-crm="Klaviyo">Klaviyo</span>
+
+                    <button class="btn-icon" id="theme-toggle" onclick="toggleTheme()" title="Toggle Theme (T)">
+                        <svg class="icon icon-moon" viewBox="0 0 24 24">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                        <svg class="icon icon-sun" style="display:none;" viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                    </button>
+                </div>
+                <!-- Subject bar -->
+                <div class="vh-subject-bar">
+                    <span class="vh-sender-pill">Mieux Que Des Fleurs</span>
+                    <h1 class="vh-subject">[PREVIEW] Votre offre : Jusqu&#39;à -95 € + 1 airfryer offert !*</h1>
+                    <span class="vh-date">15/12/2026 à 09:54</span>
+                </div>
+            </header>
+
+            <!-- Email Content -->
+            <div class="viewer-content">
+                <div id="deviceFrame" data-mode="desktop"
+                    style="width: 100%; max-width: 800px; height: 100%; transition: max-width 0.3s ease;">
+                    <iframe id="emailFrame" class="email-frame" sandbox="allow-same-origin allow-popups"></iframe>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sidebar -->
+        <aside class="viewer-sidebar">
+            <div class="tab-bar">
+                <button class="tab-btn active" data-tab="meta" onclick="showTab('meta')">META</button>
+                <button class="tab-btn" data-tab="pixels" onclick="showTab('pixels')">PIXELS</button>
+                <button class="tab-btn" data-tab="links" onclick="showTab('links')">LINKS <span class="tab-count-badge">8</span></button>
+            </div>
+
+            <div class="sidebar-content">
+
+                <!-- META Tab -->
+                <div class="tab-pane" id="tab-meta">
+                    <div class="stat-grid">
+                        <div class="stat-cell">
+                            <span class="sc-label">Sender</span>
+                            <span class="sc-value">Mieux Que Des Fleurs</span>
+                        </div>
+                        <div class="stat-cell">
+                            <span class="sc-label">CRM</span>
+                            <span class="sc-value text-cyan">Klaviyo</span>
+                        </div>
+                        <div class="stat-cell sc-wide">
+                            <span class="sc-label">Subject</span>
+                            <span class="sc-value" title="[PREVIEW] Votre offre : Jusqu&#39;à -95 € + 1 airfryer offert !*">[PREVIEW] Votre offre : Jusqu&#39;à -95 € + 1 airfryer offert !*</span>
+                        </div>
+                        <div class="stat-cell sc-wide">
+                            <span class="sc-label">Preheader</span>
+                            <span class="sc-value" title="RIEN NE VAUT UN BON DÎNER ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ...">RIEN NE VAUT UN BON DÎNER ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ­ ...</span>
+                        </div>
+                        <div class="stat-cell">
+                            <span class="sc-label">Received</span>
+                            <span class="sc-value">15/12/2026 à 09:54</span>
+                        </div>
+                        <div class="stat-cell">
+                            <span class="sc-label">Size</span>
+                            <span class="sc-value text-yellow">40.2 KB</span>
+                        </div>
+                        <div class="stat-cell">
+                            <span class="sc-label">Clipping Risk</span>
+                            <span class="sc-value text-green">
+                                Low
+                            </span>
+                        </div>
+                        <div class="stat-cell">
+                            <span class="sc-label">Links</span>
+                            <span class="sc-value">8</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PIXELS Tab -->
+                <div class="tab-pane" id="tab-pixels" style="display:none;">
+                    
+                    <div style="padding: 12px;">
+                        
+                        <div class="link-card-v2" style="cursor: default; border-color: var(--accent-green); opacity: 0.9; margin-bottom: 8px;">
+                            <div class="card-v2-header" style="background: rgba(80, 250, 123, 0.05);">
+                                <span class="card-v2-index" style="background: var(--accent-green); color: #0C0D10;">P</span>
+                                <span class="card-v2-domain">pixel.gtinsi.de</span>
+                                <span class="card-v2-tag"
+                                    style="color: var(--accent-green); background: rgba(80, 250, 123, 0.1);">PIXEL</span>
+                            </div>
+                            <div class="card-v2-body">
+                                <div class="card-v2-text text-green">Integration: OK</div>
+                                <div class="card-v2-url-zone">
+                                    <code class="card-v2-url">https://pixel.gtinsi.de/6ab23e5d8313a</code>
+                                    <button class="card-v2-copy-btn"
+                                        onclick="event.stopPropagation(); copyLink(this, "https://pixel.gtinsi.de/6ab23e5d8313a")">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="link-card-v2" style="cursor: default; border-color: var(--accent-green); opacity: 0.9; margin-bottom: 8px;">
+                            <div class="card-v2-header" style="background: rgba(80, 250, 123, 0.05);">
+                                <span class="card-v2-index" style="background: var(--accent-green); color: #0C0D10;">P</span>
+                                <span class="card-v2-domain">ctrk.klclick.com</span>
+                                <span class="card-v2-tag"
+                                    style="color: var(--accent-green); background: rgba(80, 250, 123, 0.1);">PIXEL</span>
+                            </div>
+                            <div class="card-v2-body">
+                                <div class="card-v2-text text-green">Integration: OK</div>
+                                <div class="card-v2-url-zone">
+                                    <code class="card-v2-url">https://ctrk.klclick.com/o/01M9WJ0N7Y6304AYBBZNGYCN9X</code>
+                                    <button class="card-v2-copy-btn"
+                                        onclick="event.stopPropagation(); copyLink(this, "https://ctrk.klclick.com/o/01M9WJ0N7Y6304AYBBZNGYCN9X")">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                    
+                </div>
+
+                <!-- LINKS Tab -->
+                <div class="tab-pane" id="tab-links" style="display:none;">
+                    <div class="lf-filter-row" id="linkFilterRow">
+                        <button class="lf-chip active" onclick="filterLinks('all')">All</button>
+                        <button class="lf-chip" onclick="filterLinks('tracking')">Tracking</button>
+                        <button class="lf-chip" onclick="filterLinks('http')">HTTP</button>
+                    </div>
+                    <div style="padding: 8px 10px;">
+                        
+                        <div class="link-card-v2" id="lc-1">
+                            <div class="card-v2-header" onclick="toggleExpand(this.closest('.link-card-v2'))">
+                                <span class="card-v2-index" onclick="event.stopPropagation(); highlightLink(1)">1</span>
+                                <span class="card-v2-domain">ctrk.klclick.com</span>
+                                <div style="display: flex; gap: 4px;">
+                                    
+                                    
+                                    
+                                </div>
+                            </div>
+                            <div class="card-v2-url-preview" onclick="toggleExpand(this.closest('.link-card-v2'))">
+                                <code class="card-v2-url-truncated">https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_0</code>
+                                <button class="btn-card" title="Copy URL"
+                                    onclick="event.stopPropagation(); copyLink(this, "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_0")">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="card-expand-zone">
+                                <div class="card-v2-body">
+                                    <div class="card-v2-text"></div>
+                                    <div class="card-v2-url-zone" style="flex-direction: column; align-items: stretch;">
+                                        <code class="card-v2-url">https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_0</code>
+                                        <div style="display: flex; gap: 8px; margin-top: 8px; justify-content: flex-end;">
+                                            <button class="btn-card" title="Verify Link"
+                                                onclick="event.stopPropagation(); runAudit(this, "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_0", 1)">
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                                                    stroke="currentColor" stroke-width="2">
+                                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                                </svg>
+                                            </button>
+                                            <button class="btn-card" title="Copy URL"
+                                                onclick="event.stopPropagation(); copyLink(this, "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_0")">
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                                                    stroke="currentColor" stroke-width="2">
+                                                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Audit Log Container -->
+                                    <div class="audit-log-container">
+                                        <div class="audit-status-bar">
+                                            <span class="audit-status-text">Scanning...</span>
+                                        </div>
+                                        <div class="audit-timeline">
+                                            <!-- Log items will be injected here -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="link-card-v2" id="lc-2">
+                            <div class="card-v2-header" onclick="toggleExpand(this.closest('.link-card-v2'))">
+                                <span class="card-v2-index" onclick="event.stopPropagation(); highlightLink(2)">2</span>
+                                <span class="card-v2-domain">ctrk.klclick.com</span>
+                                <div style="display: flex; gap: 4px;">
+                                    
+                                    
+                                    
+                                </div>
+                            </div>
+                            <div class="card-v2-url-preview" onclick="toggleExpand(this.closest('.link-card-v2'))">
+                                <code class="card-v2-url-truncated">https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_1</code>
+                                <button class="btn-card" title="Copy URL"
+                                    onclick="event.stopPropagation(); copyLink(this, "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_1")">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="card-expand-zone">
+                                <div class="card-v2-body">
+                                    <div class="card-v2-text">J&#39;en profite</div>
+                                    <div class="card-v2-url-zone" style="flex-direction: column; align-items: stretch;">
+                                        <code class="card-v2-url">https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_1</code>
+                                        <div style="display: flex; gap: 8px; margin-top: 8px; justify-content: flex-end;">
+                                            <button class="btn-card" title="Verify Link"
+                                                onclick="event.stopPropagation(); runAudit(this, "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_1", 2)">
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                                                    stroke="currentColor" stroke-width="2">
+                                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                                </svg>
+                                            </button>
+                                            <button class="btn-card" title="Copy URL"
+                                                onclick="event.stopPropagation(); copyLink(this, "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_1")">
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                                                    stroke="currentColor" stroke-width="2">
+                                                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Audit Log Container -->
+                                    <div class="audit-log-container">
+                                        <div class="audit-status-bar">
+                                            <span class="audit-status-text">Scanning...</span>
+                                        </div>
+                                        <div class="audit-timeline">
+                                            <!-- Log items will be injected here -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="link-card-v2" id="lc-3">
+                            <div class="card-v2-header" onclick="toggleExpand(this.closest('.link-card-v2'))">
+                                <span class="card-v2-index" onclick="event.stopPropagation(); highlightLink(3)">3</span>
+                                <span class="card-v2-domain">ctrk.klclick.com</span>
+                                <div style="display: flex; gap: 4px;">
+                                    
+                                    
+                                    
+                                </div>
+                            </div>
+                            <div class="card-v2-url-preview" onclick="toggleExpand(this.closest('.link-card-v2'))">
+                                <code class="card-v2-url-truncated">https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_2</code>
+                                <button class="btn-card" title="Copy URL"
+                                    onclick="event.stopPropagation(); copyLink(this, "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_2")">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="card-expand-zone">
+                                <div class="card-v2-body">
+                                    <div class="card-v2-text">ce lien</div>
+                                    <div class="card-v2-url-zone" style="flex-direction: column; align-items: stretch;">
+                                        <code class="card-v2-url">https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_2</code>
+                                        <div style="display: flex; gap: 8px; margin-top: 8px; justify-content: flex-end;">
+                                            <button class="btn-card" title="Verify Link"
+                                                onclick="event.stopPropagation(); runAudit(this, "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_2", 3)">
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                                                    stroke="currentColor" stroke-width="2">
+                                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                                </svg>
+                                            </button>
+                                            <button class="btn-card" title="Copy URL"
+                                                onclick="event.stopPropagation(); copyLink(this, "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_2")">
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                                                    stroke="currentColor" stroke-width="2">
+                                                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Audit Log Container -->
+                                    <div class="audit-log-container">
+                                        <div class="audit-status-bar">
+                                            <span class="audit-status-text">Scanning...</span>
+                                        </div>
+                                        <div class="audit-timeline">
+                                            <!-- Log items will be injected here -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="link-card-v2" id="lc-4">
+                            <div class="card-v2-header" onclick="toggleExpand(this.closest('.link-card-v2'))">
+                                <span class="card-v2-index" onclick="event.stopPropagation(); highlightLink(4)">4</span>
+                                <span class="card-v2-domain">ctrk.klclick.com</span>
+                                <div style="display: flex; gap: 4px;">
+                                    
+                                    
+                                    
+                                </div>
+                            </div>
+                            <div class="card-v2-url-preview" onclick="toggleExpand(this.closest('.link-card-v2'))">
+                                <code class="card-v2-url-truncated">https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_3</code>
+                                <button class="btn-card" title="Copy URL"
+                                    onclick="event.stopPropagation(); copyLink(this, "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_3")">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="card-expand-zone">
+                                <div class="card-v2-body">
+                                    <div class="card-v2-text">J&#39;en profite</div>
+                                    <div class="card-v2-url-zone" style="flex-direction: column; align-items: stretch;">
+                                        <code class="card-v2-url">https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_3</code>
+                                        <div style="display: flex; gap: 8px; margin-top: 8px; justify-content: flex-end;">
+                                            <button class="btn-card" title="Verify Link"
+                                                onclick="event.stopPropagation(); runAudit(this, "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_3", 4)">
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                                                    stroke="currentColor" stroke-width="2">
+                                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                                </svg>
+                                            </button>
+                                            <button class="btn-card" title="Copy URL"
+                                                onclick="event.stopPropagation(); copyLink(this, "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_3")">
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                                                    stroke="currentColor" stroke-width="2">
+                                                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Audit Log Container -->
+                                    <div class="audit-log-container">
+                                        <div class="audit-status-bar">
+                                            <span class="audit-status-text">Scanning...</span>
+                                        </div>
+                                        <div class="audit-timeline">
+                                            <!-- Log items will be injected here -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="link-card-v2" id="lc-5">
+                            <div class="card-v2-header" onclick="toggleExpand(this.closest('.link-card-v2'))">
+                                <span class="card-v2-index" onclick="event.stopPropagation(); highlightLink(5)">5</span>
+                                <span class="card-v2-domain">ctrk.klclick.com</span>
+                                <div style="display: flex; gap: 4px;">
+                                    
+                                    
+                                    
+                                </div>
+                            </div>
+                            <div class="card-v2-url-preview" onclick="toggleExpand(this.closest('.link-card-v2'))">
+                                <code class="card-v2-url-truncated">https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_4</code>
+                                <button class="btn-card" title="Copy URL"
+                                    onclick="event.stopPropagation(); copyLink(this, "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_4")">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="card-expand-zone">
+                                <div class="card-v2-body">
+                                    <div class="card-v2-text">www.hellofresh.fr/conditions-generales</div>
+                                    <div class="card-v2-url-zone" style="flex-direction: column; align-items: stretch;">
+                                        <code class="card-v2-url">https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_4</code>
+                                        <div style="display: flex; gap: 8px; margin-top: 8px; justify-content: flex-end;">
+                                            <button class="btn-card" title="Verify Link"
+                                                onclick="event.stopPropagation(); runAudit(this, "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_4", 5)">
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                                                    stroke="currentColor" stroke-width="2">
+                                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                                </svg>
+                                            </button>
+                                            <button class="btn-card" title="Copy URL"
+                                                onclick="event.stopPropagation(); copyLink(this, "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_4")">
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                                                    stroke="currentColor" stroke-width="2">
+                                                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Audit Log Container -->
+                                    <div class="audit-log-container">
+                                        <div class="audit-status-bar">
+                                            <span class="audit-status-text">Scanning...</span>
+                                        </div>
+                                        <div class="audit-timeline">
+                                            <!-- Log items will be injected here -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="link-card-v2" id="lc-6">
+                            <div class="card-v2-header" onclick="toggleExpand(this.closest('.link-card-v2'))">
+                                <span class="card-v2-index" onclick="event.stopPropagation(); highlightLink(6)">6</span>
+                                <span class="card-v2-domain">ctrk.klclick.com</span>
+                                <div style="display: flex; gap: 4px;">
+                                    
+                                    
+                                    
+                                </div>
+                            </div>
+                            <div class="card-v2-url-preview" onclick="toggleExpand(this.closest('.link-card-v2'))">
+                                <code class="card-v2-url-truncated">https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_5</code>
+                                <button class="btn-card" title="Copy URL"
+                                    onclick="event.stopPropagation(); copyLink(this, "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_5")">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="card-expand-zone">
+                                <div class="card-v2-body">
+                                    <div class="card-v2-text">www.mangerbouger.fr</div>
+                                    <div class="card-v2-url-zone" style="flex-direction: column; align-items: stretch;">
+                                        <code class="card-v2-url">https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_5</code>
+                                        <div style="display: flex; gap: 8px; margin-top: 8px; justify-content: flex-end;">
+                                            <button class="btn-card" title="Verify Link"
+                                                onclick="event.stopPropagation(); runAudit(this, "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_5", 6)">
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                                                    stroke="currentColor" stroke-width="2">
+                                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                                </svg>
+                                            </button>
+                                            <button class="btn-card" title="Copy URL"
+                                                onclick="event.stopPropagation(); copyLink(this, "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_5")">
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                                                    stroke="currentColor" stroke-width="2">
+                                                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Audit Log Container -->
+                                    <div class="audit-log-container">
+                                        <div class="audit-status-bar">
+                                            <span class="audit-status-text">Scanning...</span>
+                                        </div>
+                                        <div class="audit-timeline">
+                                            <!-- Log items will be injected here -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="link-card-v2" id="lc-7">
+                            <div class="card-v2-header" onclick="toggleExpand(this.closest('.link-card-v2'))">
+                                <span class="card-v2-index" onclick="event.stopPropagation(); highlightLink(7)">7</span>
+                                <span class="card-v2-domain">HelloFresh, c&#39;est quoi </span>
+                                <div style="display: flex; gap: 4px;">
+                                    
+                                    <span class="card-v2-tag tag-unsecure"><svg width="8"
+                                            height="8" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                            stroke-width="3">
+                                            <path
+                                                d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+                                            <line x1="12" y1="9" x2="12" y2="13" />
+                                            <line x1="12" y1="17" x2="12.01" y2="17" />
+                                        </svg> HTTP</span>
+                                    
+                                </div>
+                            </div>
+                            <div class="card-v2-url-preview" onclick="toggleExpand(this.closest('.link-card-v2'))">
+                                <code class="card-v2-url-truncated">http://HelloFresh, c&#39;est quoi ?utm_source=Klaviyo&amp;utm_medium=flow&amp;utm_campaign=Hello%20Fresh%20-%20Campagne%20Insertion%20Panier%20-%20Janvier%202027%20%28W32Wb8%29&amp;_kx=F7OK-fxWTQBCgRr7w2cd8g.Qb2tyP</code>
+                                <button class="btn-card" title="Copy URL"
+                                    onclick="event.stopPropagation(); copyLink(this, "http://HelloFresh, c\u0027est quoi ?utm_source=Klaviyo\u0026utm_medium=flow\u0026utm_campaign=Hello%20Fresh%20-%20Campagne%20Insertion%20Panier%20-%20Janvier%202027%20%28W32Wb8%29\u0026_kx=F7OK-fxWTQBCgRr7w2cd8g.Qb2tyP")">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="card-expand-zone">
+                                <div class="card-v2-body">
+                                    <div class="card-v2-text">Vous pouvez vous désinscrire ici.</div>
+                                    <div class="card-v2-url-zone" style="flex-direction: column; align-items: stretch;">
+                                        <code class="card-v2-url">http://HelloFresh, c&#39;est quoi ?utm_source=Klaviyo&amp;utm_medium=flow&amp;utm_campaign=Hello%20Fresh%20-%20Campagne%20Insertion%20Panier%20-%20Janvier%202027%20%28W32Wb8%29&amp;_kx=F7OK-fxWTQBCgRr7w2cd8g.Qb2tyP</code>
+                                        <div style="display: flex; gap: 8px; margin-top: 8px; justify-content: flex-end;">
+                                            <button class="btn-card" title="Verify Link"
+                                                onclick="event.stopPropagation(); runAudit(this, "http://HelloFresh, c\u0027est quoi ?utm_source=Klaviyo\u0026utm_medium=flow\u0026utm_campaign=Hello%20Fresh%20-%20Campagne%20Insertion%20Panier%20-%20Janvier%202027%20%28W32Wb8%29\u0026_kx=F7OK-fxWTQBCgRr7w2cd8g.Qb2tyP", 7)">
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                                                    stroke="currentColor" stroke-width="2">
+                                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                                </svg>
+                                            </button>
+                                            <button class="btn-card" title="Copy URL"
+                                                onclick="event.stopPropagation(); copyLink(this, "http://HelloFresh, c\u0027est quoi ?utm_source=Klaviyo\u0026utm_medium=flow\u0026utm_campaign=Hello%20Fresh%20-%20Campagne%20Insertion%20Panier%20-%20Janvier%202027%20%28W32Wb8%29\u0026_kx=F7OK-fxWTQBCgRr7w2cd8g.Qb2tyP")">
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                                                    stroke="currentColor" stroke-width="2">
+                                                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Audit Log Container -->
+                                    <div class="audit-log-container">
+                                        <div class="audit-status-bar">
+                                            <span class="audit-status-text">Scanning...</span>
+                                        </div>
+                                        <div class="audit-timeline">
+                                            <!-- Log items will be injected here -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="link-card-v2" id="lc-8">
+                            <div class="card-v2-header" onclick="toggleExpand(this.closest('.link-card-v2'))">
+                                <span class="card-v2-index" onclick="event.stopPropagation(); highlightLink(8)">8</span>
+                                <span class="card-v2-domain">manage.kmail-lists.com</span>
+                                <div style="display: flex; gap: 4px;">
+                                    
+                                    <span class="card-v2-tag tag-unsecure"><svg width="8"
+                                            height="8" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                            stroke-width="3">
+                                            <path
+                                                d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+                                            <line x1="12" y1="9" x2="12" y2="13" />
+                                            <line x1="12" y1="17" x2="12.01" y2="17" />
+                                        </svg> HTTP</span>
+                                    
+                                </div>
+                            </div>
+                            <div class="card-v2-url-preview" onclick="toggleExpand(this.closest('.link-card-v2'))">
+                                <code class="card-v2-url-truncated">http://manage.kmail-lists.com/subscriptions/placeholder</code>
+                                <button class="btn-card" title="Copy URL"
+                                    onclick="event.stopPropagation(); copyLink(this, "http://manage.kmail-lists.com/subscriptions/placeholder")">
+                                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                    </svg>
+                                </button>
+                            </div>
+                            <div class="card-expand-zone">
+                                <div class="card-v2-body">
+                                    <div class="card-v2-text">click here</div>
+                                    <div class="card-v2-url-zone" style="flex-direction: column; align-items: stretch;">
+                                        <code class="card-v2-url">http://manage.kmail-lists.com/subscriptions/placeholder</code>
+                                        <div style="display: flex; gap: 8px; margin-top: 8px; justify-content: flex-end;">
+                                            <button class="btn-card" title="Verify Link"
+                                                onclick="event.stopPropagation(); runAudit(this, "http://manage.kmail-lists.com/subscriptions/placeholder", 8)">
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                                                    stroke="currentColor" stroke-width="2">
+                                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                                    <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                                                </svg>
+                                            </button>
+                                            <button class="btn-card" title="Copy URL"
+                                                onclick="event.stopPropagation(); copyLink(this, "http://manage.kmail-lists.com/subscriptions/placeholder")">
+                                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                                                    stroke="currentColor" stroke-width="2">
+                                                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </div>
+
+                                    <!-- Audit Log Container -->
+                                    <div class="audit-log-container">
+                                        <div class="audit-status-bar">
+                                            <span class="audit-status-text">Scanning...</span>
+                                        </div>
+                                        <div class="audit-timeline">
+                                            <!-- Log items will be injected here -->
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Sticky Footer in Sidebar -->
+            <div class="sidebar-footer">
+                <p style="font-size: 0.75rem; color: var(--text-muted); text-align: center; margin: 0;">
+                    © 2025 <a href="https://github.com/benoit-prentout" target="_blank"
+                        style="color: var(--vw-mint, #6AE7C8); text-decoration: underline dotted; font-weight: 600;">Benoît
+                        Prentout</a>.
+                    All rights reserved.
+                </p>
+            </div>
+        </aside>
+    </div>
+
+
+
+    <!-- Mobile sidebar toggle button -->
+    <button id="sidebarToggle" class="sidebar-mobile-toggle" onclick="toggleMobileSidebar()" title="Toggle Links Panel">
+        ☰ Links
+    </button>
+
+    <!-- Link overlays container -->
+    <div id="linkOverlays" style="position: fixed; top: 0; left: 0; pointer-events: none; z-index: 100;"></div>
+
+    <!-- Keyboard shortcut legend -->
+    <div id="shortcutPanel" class="shortcut-panel" style="display:none;">
+        <div class="sp-title">Shortcuts</div>
+        <div class="sp-grid">
+            <kbd>1</kbd><span>Mobile view</span>
+            <kbd>2</kbd><span>Tablet view</span>
+            <kbd>3</kbd><span>Desktop view</span>
+            <kbd>H</kbd><span>Toggle link badges</span>
+            <kbd>T</kbd><span>Toggle dark mode</span>
+            <kbd>D</kbd><span>Download ZIP</span>
+            <kbd>↑ ↓</kbd><span>Scroll email</span>
+            <kbd>?</kbd><span>This panel</span>
+        </div>
+    </div>
+
+    <script src="../assets/js/main.js"></script>
+    <script>
+        const content = "<!DOCTYPE html>\n<html xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:v=\"urn:schemas-microsoft-com:vml\"><head>\n<title>\n</title>\n<!--[if !mso]><!-->\n<meta content=\"IE=edge\" http-equiv=\"X-UA-Compatible\"/>\n<!--<![endif]-->\n<meta content=\"text/html; charset=utf-8\" http-equiv=\"Content-Type\"/>\n<meta content=\"width=device-width, initial-scale=1\" name=\"viewport\"/>\n<!--[if mso]>\r\n        <noscript>\r\n        <xml>\r\n        <o:OfficeDocumentSettings>\r\n          <o:AllowPNG/>\r\n          <o:PixelsPerInch>96</o:PixelsPerInch>\r\n        </o:OfficeDocumentSettings>\r\n        </xml>\r\n        </noscript>\r\n        <![endif]-->\n<!--[if lte mso 11]>\r\n        <style type=\"text/css\" data-inliner=\"ignore\">\r\n          .mj-outlook-group-fix { width:100% !important; }\r\n        </style>\r\n        <![endif]-->\n<!--[if !mso]><!--><!--<![endif]-->\n<style>a:not([name]) {color:#4685d3;text-decoration:underline}\r\na:link {color:#4685d3;text-decoration:underline}\r\na:visited {color:#4685d3;text-decoration:underline}\r\na:active {color:#4685d3;text-decoration:underline}\r\na:hover {color:#4685d3;text-decoration:underline}</style><style>@import url(https://static-forms.klaviyo.com/fonts/api/v1/Qb2tyP/custom_fonts.css);\r\n#outlook a {\r\n    padding: 0\r\n    }\r\nbody {\r\n    margin: 0;\r\n    padding: 0;\r\n    -webkit-text-size-adjust: 100%;\r\n    -ms-text-size-adjust: 100%\r\n    }\r\ntable, td {\r\n    border-collapse: collapse;\r\n    mso-table-lspace: 0;\r\n    mso-table-rspace: 0\r\n    }\r\nimg {\r\n    border: 0;\r\n    line-height: 100%;\r\n    outline: none;\r\n    text-decoration: none;\r\n    -ms-interpolation-mode: bicubic\r\n    }\r\np {\r\n    display: block;\r\n    margin: 13px 0\r\n    }\r\n@media only screen and (min-width: 480px) {\r\n    .mj-column-per-100 {\r\n        width: 100% !important;\r\n        max-width: 100%\r\n        }\r\n    }\r\n@media only screen and (max-width: 480px) {\r\n    div.kl-row.colstack div.kl-column {\r\n        display: block !important;\r\n        width: 100% !important\r\n        }\r\n    }\r\n@media only screen and (max-width: 480px) {\r\n    .component-wrapper .mob-no-spc {\r\n        padding-left: 0 !important;\r\n        padding-right: 0 !important\r\n        }\r\n    }\r\n@media only screen and (max-width: 480px) {\r\n    td.kl-img-base-auto-width {\r\n        width: 100% !important\r\n        }\r\n    }\r\n@media only screen and (max-width: 480px) {\r\n    td.mobile-only {\r\n        display: table-cell !important\r\n        }\r\n    div.mobile-only {\r\n        display: block !important\r\n        }\r\n    table.mobile-only {\r\n        display: table !important\r\n        }\r\n    .desktop-only {\r\n        display: none !important\r\n        }\r\n    }\r\n@media only screen and (max-width: 480px) {\r\n    .table-mobile-only {\r\n        display: table-cell !important;\r\n        max-height: none !important\r\n        }\r\n    .table-mobile-only.block {\r\n        display: block !important\r\n        }\r\n    .table-mobile-only.inline-block {\r\n        display: inline-block !important\r\n        }\r\n    .table-desktop-only {\r\n        max-height: 0 !important;\r\n        display: none !important;\r\n        mso-hide: all !important;\r\n        overflow: hidden !important\r\n        }\r\n    }\r\n@media only screen and (max-width: 480px) {\r\n    body.mce-content-body, /* NOTE: needed for internal tinymce styles */.kl-text > div, .kl-table-subblock > div, .kl-split-subblock > div {\r\n        font-size: 14px !important;\r\n        line-height: 1.3 !important\r\n        }\r\n    }\r\n@media only screen and (max-width: 480px) {\r\n    h1 {\r\n        font-size: 40px !important;\r\n        line-height: 1.3 !important\r\n        }\r\n    }\r\n@media only screen and (max-width: 480px) {\r\n    h2 {\r\n        font-size: 32px !important;\r\n        line-height: 1.3 !important\r\n        }\r\n    }\r\n@media only screen and (max-width: 480px) {\r\n    h3 {\r\n        font-size: 24px !important;\r\n        line-height: 1.3 !important\r\n        }\r\n    }\r\n@media only screen and (max-width: 480px) {\r\n    h4 {\r\n        font-size: 18px !important;\r\n        line-height: 1.3 !important\r\n        }\r\n    }\r\n@media only screen and (max-width: 480px) {\r\n    .root-container {\r\n        width: 100% !important\r\n        }\r\n    .root-container-spacing {\r\n        padding: 10px !important\r\n        }\r\n    .content-padding {\r\n        padding-left: 0 !important;\r\n        padding-right: 0 !important\r\n        }\r\n    .content-padding.kl-first {\r\n        padding-top: 0 !important\r\n        }\r\n    .content-padding.kl-last {\r\n        padding-bottom: 0 !important\r\n        }\r\n    .kl-column > .component-wrapper {\r\n        padding-left: 0 !important;\r\n        padding-right: 0 !important;\r\n        width: unset !important\r\n        }\r\n    .kl-text {\r\n        padding-right: 18px !important;\r\n        padding-left: 18px !important\r\n        }\r\n    }</style></head>\n<body style=\"word-spacing:normal;background-color:#FEF1E7;\">\n<div style=\"display:none;font-size:1px;color:#ffffff;line-height:1px;max-height:0px;max-width:0px;opacity:0;overflow:hidden;\">\r\n       RIEN NE VAUT UN BON D\u00ceNER\u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u2007\u034f \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad \u00ad\r\n    </div>\n<!-- TRACKING_PIXEL_TOP -->\n<div class=\"root-container\" id=\"bodyTable\" style=\"background-position:center top; background-repeat:repeat; background-size:contain; background-color:#FEF1E7\">\n<div class=\"root-container-spacing\" style=\"font-size:0; padding-bottom:20px; padding-top:50px\">\n<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"kl-section\" role=\"presentation\" style=\"width:100%;\">\n<tbody>\n<tr>\n<td>\n<!--[if mso | IE]><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"kl-section-outlook\" style=\"width:600px;\" width=\"600\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n<div style=\"margin:0px auto;max-width:600px;\">\n<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\">\n<tbody>\n<tr>\n<td style=\"direction:ltr;font-size:0px;padding:0px;text-align:center;\">\n<!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"\" style=\"width:600px;\" width=\"600\" bgcolor=\"#ffffff\" ><tr><td style=\"line-height:0px;font-size:0px;mso-line-height-rule:exactly;\"><![endif]-->\n<div style=\"background:#ffffff;background-color:#ffffff;margin:0px auto;border-radius:0px 0px 0px 0px;max-width:600px;\">\n<table align=\"center\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"background:#ffffff;background-color:#ffffff;width:100%;border-radius:0px 0px 0px 0px;\">\n<tbody>\n<tr>\n<td style=\"direction:ltr;font-size:0px;padding:20px 0;padding-bottom:0px;padding-left:0px;padding-right:0px;padding-top:0px;text-align:center;\">\n<!--[if mso | IE]><table role=\"presentation\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><![endif]-->\n<div class=\"content-padding kl-first kl-last\" style=\"padding-left:0; padding-right:0; padding-top:0; padding-bottom:0\">\n<!--[if true]><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"600\" style=\"width:600px;direction:ltr\"><tr><![endif]-->\n<div class=\"kl-row colstack\" style=\"display:table;table-layout:fixed;width:100%;\">\n<!--[if true]><td style=\"vertical-align:top;width:600px;\"><![endif]-->\n<div class=\"kl-column\" style=\"display:table-cell;vertical-align:top;width:100%;\">\n<div class=\"mj-column-per-100 mj-outlook-group-fix component-wrapper\" style=\"font-size:0px;text-align:left;direction:ltr;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" width=\"100%\">\n<tbody>\n<tr>\n<td class=\"\" style=\"vertical-align:top;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n<tbody>\n<tr>\n<td align=\"center\" class=\"kl-image\" style=\"font-size:0px;word-break:break-word;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"border-collapse:collapse;border-spacing:0px;\">\n<tbody>\n<tr>\n<td class=\"kl-img-base-auto-width\" style=\"border:0;padding:0px 0px 0px 0px;width:600px;\" valign=\"top\">\n<img src=\"img_0.jpg\" style=\"border:0; height:auto; line-height:100%; max-width:100%; outline:none; text-decoration:none; display:block; font-size:13px; width:100%\" width=\"600\"/>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div class=\"mj-column-per-100 mj-outlook-group-fix component-wrapper\" style=\"font-size:0px;text-align:left;direction:ltr;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" width=\"100%\">\n<tbody>\n<tr>\n<td class=\"\" style=\"background-color:#01B9B5;vertical-align:top;padding-top:9px;padding-right:18px;padding-bottom:9px;padding-left:18px;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n<tbody>\n<tr>\n<td align=\"left\" class=\"kl-text\" style=\"background:#01B9B5;font-size:0px;padding:0px;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;word-break:break-word;\">\n<div style=\"font-family:'Helvetica Neue',Arial;font-size:14px;font-style:normal;font-weight:400;letter-spacing:0px;line-height:1.3;text-align:left;color:#222222;\"><div style=\"text-align: center;\"><span style=\"color: rgb(255, 255, 255); font-family: Cabin, Geneva, Tahoma, Verdana, sans-serif; font-weight: 400; font-style: normal;\">Encore merci pour votre commande ! Voici votre code promo exclusif \ud83c\udf89</span></div></div>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div class=\"mj-column-per-100 mj-outlook-group-fix component-wrapper\" style=\"font-size:0px;text-align:left;direction:ltr;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" width=\"100%\">\n<tbody>\n<tr>\n<td class=\"\" style=\"vertical-align:top;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n<tbody>\n<tr>\n<td style=\"background:#01B9B5;font-size:0px;word-break:break-word;\">\n<div style=\"height:20px;line-height:20px;\">\u200a</div>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div class=\"mj-column-per-100 mj-outlook-group-fix component-wrapper\" style=\"font-size:0px;text-align:left;direction:ltr;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" width=\"100%\">\n<tbody>\n<tr>\n<td class=\"\" style=\"vertical-align:top;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n<tbody>\n<tr>\n<td align=\"center\" class=\"kl-image\" style=\"font-size:0px;word-break:break-word;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"border-collapse:collapse;border-spacing:0px;\">\n<tbody>\n<tr>\n<td class=\"kl-img-base-auto-width\" style=\"border:0;padding:0px 0px 0px 0px;width:600px;\" valign=\"top\">\n<a class=\"kl-img-link\" data-index=\"1\" href=\"https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_0\" style=\"color:#4685d3; text-decoration:underline; display:block\">\n<img src=\"img_1.jpg\" style=\"border:0; height:auto; line-height:100%; max-width:100%; outline:none; text-decoration:none; display:block; font-size:13px; width:100%\" width=\"600\"/>\n</a>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div class=\"mj-column-per-100 mj-outlook-group-fix component-wrapper\" style=\"font-size:0px;text-align:left;direction:ltr;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" width=\"100%\">\n<tbody>\n<tr>\n<td class=\"\" style=\"vertical-align:top;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n<tbody>\n<tr>\n<td style=\"background:#FFFFFF;font-size:0px;word-break:break-word;\">\n<div style=\"height:40px;line-height:40px;\">\u200a</div>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div class=\"mj-column-per-100 mj-outlook-group-fix component-wrapper\" style=\"font-size:0px;text-align:left;direction:ltr;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" width=\"100%\">\n<tbody>\n<tr>\n<td class=\"\" style=\"background-color:#FFFFFF;vertical-align:top;padding-top:9px;padding-right:20px;padding-bottom:9px;padding-left:20px;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n<tbody>\n<tr>\n<td align=\"left\" class=\"kl-text\" style=\"background:#FFFFFF;font-size:0px;padding:0px;padding-top:0px;padding-right:33px;padding-bottom:0px;padding-left:33px;word-break:break-word;\">\n<div style=\"font-family:'Helvetica Neue',Arial;font-size:14px;font-style:normal;font-weight:400;letter-spacing:0px;line-height:1.3;text-align:left;color:#222222;\"><div style=\"text-align: center;\"><span style=\"color: rgb(0, 0, 0); font-family: Cabin, Geneva, Tahoma, Verdana, sans-serif; font-size: 25px;\"><strong style=\"font-weight: 700;\">Jusqu'\u00e0</strong></span><span style=\"color: rgb(39, 94, 94); font-family: Cabin, Geneva, Tahoma, Verdana, sans-serif; font-size: 25px;\"><strong style=\"font-weight: 700;\"> 95\u20ac offerts</strong></span><span style=\"color: rgb(0, 0, 0); font-family: Cabin, Geneva, Tahoma, Verdana, sans-serif; font-size: 25px;\"><strong style=\"font-weight: 700;\"> sur vos premi\u00e8res Box HelloFresh + 1 airfryer offert !* gr\u00e2ce \u00e0 votre commande MieuxQueDesFleurs \ud83c\udf70\ud83e\udd57</strong></span></div></div>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div class=\"mj-column-per-100 mj-outlook-group-fix component-wrapper\" style=\"font-size:0px;text-align:left;direction:ltr;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" width=\"100%\">\n<tbody>\n<tr>\n<td class=\"\" style=\"background-color:#FFFFFF;vertical-align:top;padding-top:9px;padding-right:18px;padding-bottom:9px;padding-left:18px;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n<tbody>\n<tr>\n<td align=\"center\" class=\"kl-button\" style=\"font-size:0px;padding:0px;word-break:break-word;\" vertical-align=\"middle\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"border-collapse:separate;line-height:100%;\">\n<tbody><tr>\n<td align=\"center\" bgcolor=\"#275E5E\" role=\"presentation\" style=\"border:none;border-radius:5px;color:#FFFFFF;cursor:auto;font-family:'Cabin', Geneva, Tahoma, Verdana, sans-serif;font-size:20px;font-style:Normal;font-weight:700;letter-spacing:0px;line-height:100%;mso-padding-alt:15px 15px 15px 15px;text-decoration:none;text-transform:none;background:#275E5E;\" valign=\"middle\">\n<a data-index=\"2\" href=\"https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_1\" style='color:#FFF; text-decoration:none; display:block; background:#275E5E; font-family:\"Cabin\", Geneva, Tahoma, Verdana, sans-serif; font-size:20px; font-style:Normal; font-weight:700; line-height:100%; letter-spacing:0; margin:0; text-transform:none; padding:15px 15px 15px 15px; mso-padding-alt:0; border-radius:5px' target=\"_blank\">\r\n              J'en profite\r\n            </a>\n</td>\n</tr>\n</tbody></table>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div class=\"mj-column-per-100 mj-outlook-group-fix component-wrapper\" style=\"font-size:0px;text-align:left;direction:ltr;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" width=\"100%\">\n<tbody>\n<tr>\n<td class=\"\" style=\"vertical-align:top;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n<tbody>\n<tr>\n<td style=\"background:#FFFFFF;font-size:0px;word-break:break-word;\">\n<div style=\"height:40px;line-height:40px;\">\u200a</div>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div class=\"mj-column-per-100 mj-outlook-group-fix component-wrapper\" style=\"font-size:0px;text-align:left;direction:ltr;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" width=\"100%\">\n<tbody>\n<tr>\n<td class=\"\" style=\"vertical-align:top;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n<tbody>\n<tr>\n<td style=\"background:#D9F8ED;font-size:0px;word-break:break-word;\">\n<div style=\"height:40px;line-height:40px;\">\u200a</div>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div class=\"mj-column-per-100 mj-outlook-group-fix component-wrapper\" style=\"font-size:0px;text-align:left;direction:ltr;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" width=\"100%\">\n<tbody>\n<tr>\n<td class=\"\" style=\"background-color:#D9F8ED;vertical-align:top;padding-top:9px;padding-right:20px;padding-bottom:9px;padding-left:20px;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n<tbody>\n<tr>\n<td align=\"left\" class=\"kl-text\" style=\"background:#D9F8ED;font-size:0px;padding:0px;padding-top:0px;padding-right:33px;padding-bottom:0px;padding-left:33px;word-break:break-word;\">\n<div style=\"font-family:'Helvetica Neue',Arial;font-size:14px;font-style:normal;font-weight:400;letter-spacing:0px;line-height:1.3;text-align:left;color:#222222;\"><div style=\"text-align: left;\"><span style=\"color: rgb(0, 0, 0); font-size: 26px; font-weight: bold;\"><span style=\"font-family: Cabin, Geneva, Tahoma, Verdana, sans-serif;\">Comment utiliser mon code ?</span></span></div></div>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div class=\"mj-column-per-100 mj-outlook-group-fix component-wrapper\" style=\"font-size:0px;text-align:left;direction:ltr;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" width=\"100%\">\n<tbody>\n<tr>\n<td class=\"\" style=\"background-color:#D9F8ED;vertical-align:top;padding-top:9px;padding-right:20px;padding-bottom:9px;padding-left:20px;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n<tbody>\n<tr>\n<td align=\"left\" class=\"kl-text\" style=\"background:#D9F8ED;font-size:0px;padding:0px;padding-top:0px;padding-right:33px;padding-bottom:0px;padding-left:33px;word-break:break-word;\">\n<div style=\"font-family:'Helvetica Neue',Arial;font-size:14px;font-style:normal;font-weight:400;letter-spacing:0px;line-height:1.3;text-align:left;color:#222222;\"><div style=\"text-align: left;\"><span style=\"font-style: normal; color: rgb(0, 0, 0); font-family: Cabin, Geneva, Tahoma, Verdana, sans-serif; font-size: 16px;\"><span style=\"font-weight: 400;\">1. Cliquez sur </span></span><span style=\"color: rgb(0, 0, 0); font-family: Cabin, Geneva, Tahoma, Verdana, sans-serif; font-style: normal; font-size: 16px;\"><a data-index=\"3\" href=\"https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_2\" rel=\"noopener noreferrer nofollow\" style=\"color:rgb(2, 67, 67); text-decoration:underline\" target=\"_blank\"><span style=\"color: rgb(2, 67, 67);\"><strong style=\"font-weight: 700;\">ce lien</strong></span></a></span><span style=\"font-style: normal; color: rgb(0, 0, 0); font-family: Cabin, Geneva, Tahoma, Verdana, sans-serif; font-size: 16px;\"><span style=\"font-weight: 400;\">, votre code unique sera automatiquement int\u00e9gr\u00e9.</span></span></div><div style=\"text-align: left;\">\u00a0</div><div style=\"text-align: left;\"><span style=\"font-style: normal; color: rgb(0, 0, 0); font-family: Cabin, Geneva, Tahoma, Verdana, sans-serif; font-size: 16px;\"><span style=\"font-weight: 400;\">2. Cr\u00e9ez votre Box sur Mesure en s\u00e9lectionnant le nombre de personnes et de repas.</span></span></div><div style=\"text-align: left;\">\u00a0</div><div style=\"text-align: left;\"><span style=\"font-style: normal; color: rgb(0, 0, 0); font-family: Cabin, Geneva, Tahoma, Verdana, sans-serif; font-size: 16px;\"><span style=\"font-weight: 400;\">3. Choisissez vos recettes (date limite pour les modifier indiqu\u00e9e sur votre Menu).</span></span></div><div style=\"text-align: left;\"><span style=\"font-style: normal; color: rgb(0, 0, 0); font-family: Cabin, Geneva, Tahoma, Verdana, sans-serif; font-size: 16px;\"><span style=\"font-weight: 400;\">\u00a0</span></span></div><div style=\"text-align: left;\"><span style=\"font-style: normal; color: rgb(0, 0, 0); font-family: Cabin, Geneva, Tahoma, Verdana, sans-serif; font-size: 16px;\"><span style=\"font-weight: 400;\">4. Votre Box arrive la semaine suivante chez vous.</span></span></div><div style=\"text-align: left;\">\u200b</div><div style=\"text-align: left;\"><span style=\"font-style: normal; color: rgb(0, 0, 0); font-family: Cabin, Geneva, Tahoma, Verdana, sans-serif; font-size: 16px;\"><span style=\"font-weight: 400;\">5.\u00a0</span></span><span style=\"font-family: Cabin, Geneva, Tahoma, Verdana, sans-serif; font-size: 16px;\"><span style=\"font-weight: 400;\">R\u00e9galez-vous</span></span></div><div style=\"text-align: left;\">\u200b</div><div style=\"text-align: left;\"><span style=\"font-family: Cabin, Geneva, Tahoma, Verdana, sans-serif; font-size: 16px;\"><span style=\"font-weight: 400;\">6.\u00a0 Une fois votre 3eme box re\u00e7ue, vous pourrez commander votre po\u00eale offerte.</span></span></div><div style=\"text-align: left;\">\u200b</div></div>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div class=\"mj-column-per-100 mj-outlook-group-fix component-wrapper\" style=\"font-size:0px;text-align:left;direction:ltr;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" width=\"100%\">\n<tbody>\n<tr>\n<td class=\"\" style=\"vertical-align:top;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n<tbody>\n<tr>\n<td style=\"background:#D9F8ED;font-size:0px;word-break:break-word;\">\n<div style=\"height:40px;line-height:40px;\">\u200a</div>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div class=\"mj-column-per-100 mj-outlook-group-fix component-wrapper\" style=\"font-size:0px;text-align:left;direction:ltr;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" width=\"100%\">\n<tbody>\n<tr>\n<td class=\"\" style=\"vertical-align:top;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n<tbody>\n<tr>\n<td style=\"background:#E2FBBC;font-size:0px;word-break:break-word;\">\n<div style=\"height:40px;line-height:40px;\">\u200a</div>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div class=\"mj-column-per-100 mj-outlook-group-fix component-wrapper\" style=\"font-size:0px;text-align:left;direction:ltr;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" width=\"100%\">\n<tbody>\n<tr>\n<td class=\"\" style=\"background-color:#E2FBBC;vertical-align:top;padding-top:9px;padding-right:20px;padding-bottom:9px;padding-left:20px;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n<tbody>\n<tr>\n<td align=\"left\" class=\"kl-text\" style=\"background:#E2FBBC;font-size:0px;padding:0px;padding-top:0px;padding-right:33px;padding-bottom:0px;padding-left:33px;word-break:break-word;\">\n<div style=\"font-family:'Helvetica Neue',Arial;font-size:14px;font-style:normal;font-weight:400;letter-spacing:0px;line-height:1.3;text-align:left;color:#222222;\"><div style=\"text-align: left;\"><span style=\"color: rgb(0, 0, 0); font-family: Cabin, Geneva, Tahoma, Verdana, sans-serif; font-size: 26px;\"><strong style=\"font-weight: 700;\">La Box \u00e0 cuisiner HelloFresh, c'est :</strong></span></div></div>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div class=\"mj-column-per-100 mj-outlook-group-fix component-wrapper\" style=\"font-size:0px;text-align:left;direction:ltr;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" width=\"100%\">\n<tbody>\n<tr>\n<td class=\"\" style=\"background-color:#E2FBBC;vertical-align:top;padding-top:9px;padding-right:20px;padding-bottom:9px;padding-left:20px;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n<tbody>\n<tr>\n<td align=\"left\" class=\"kl-text\" style=\"background:#E2FBBC;font-size:0px;padding:0px;padding-top:0px;padding-right:33px;padding-bottom:0px;padding-left:33px;word-break:break-word;\">\n<div style=\"font-family:'Helvetica Neue',Arial;font-size:14px;font-style:normal;font-weight:400;letter-spacing:0px;line-height:1.3;text-align:left;color:#222222;\"><div style=\"text-align: left;\"><span style=\"font-style: normal; color: rgb(0, 0, 0); font-family: Cabin, Geneva, Tahoma, Verdana, sans-serif; font-size: 16px;\"><span style=\"font-weight: 400;\">\ud83d\udce6 Une Box livr\u00e9e \u00e0 domicile : je choisis mon cr\u00e9neau de livraison et re\u00e7ois ma Box chez moi.\u00a0</span></span></div><div style=\"text-align: left;\">\u00a0</div><div style=\"text-align: left;\"><span style=\"font-style: normal; color: rgb(0, 0, 0); font-family: Cabin, Geneva, Tahoma, Verdana, sans-serif; font-size: 16px;\"><span style=\"font-weight: 400;\">\ud83e\udd55 Des ingr\u00e9dients frais et de qualit\u00e9 en provenance de fournisseurs s\u00e9lectionn\u00e9s par nos soins. Nous donnons la priorit\u00e9 \u00e0 l\u2019origine France.</span></span></div><div style=\"text-align: left;\">\u00a0</div><div style=\"text-align: left;\"><span style=\"font-style: normal; color: rgb(0, 0, 0); font-family: Cabin, Geneva, Tahoma, Verdana, sans-serif; font-size: 16px;\"><span style=\"font-weight: 400;\">\ud83e\udd57 +54 recettes au menu chaque semaine.</span></span></div><div style=\"text-align: left;\">\u00a0</div><p dir=\"ltr\" style=\"margin-bottom:0; margin-left:0; margin-right:0; margin-top:0; padding-bottom:1em; font-style:normal; text-align:left; color:rgb(0, 0, 0); font-family:Cabin, Geneva, Tahoma, Verdana, sans-serif; font-size:16px\"><span style=\"font-style: normal; color: rgb(0, 0, 0); font-family: Cabin, Geneva, Tahoma, Verdana, sans-serif; font-size: 16px;\"><span style=\"font-weight: 400;\">\ud83e\uddd1\u200d\ud83c\udf73 Des fiches-recettes faciles \u00e0 suivre pour pr\u00e9parer de d\u00e9licieux d\u00eeners.</span></span></p><p dir=\"ltr\" style=\"margin-bottom:0; margin-left:0; margin-right:0; margin-top:0; padding-bottom:0; font-style:normal; text-align:left; color:rgb(0, 0, 0); font-family:Cabin, Geneva, Tahoma, Verdana, sans-serif; font-size:16px\"><span style=\"font-style: normal; color: rgb(0, 0, 0); font-family: Cabin, Geneva, Tahoma, Verdana, sans-serif; font-size: 16px;\"><span style=\"font-weight: 400;\">\ud83d\udd7a\ud83c\udffc Un abonnement 100% flexible : je peux mettre en pause ou suspendre mon abonnement (pas d\u2019engagement).\u00a0</span></span></p></div>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div class=\"mj-column-per-100 mj-outlook-group-fix component-wrapper\" style=\"font-size:0px;text-align:left;direction:ltr;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" width=\"100%\">\n<tbody>\n<tr>\n<td class=\"\" style=\"background-color:#E2FBBC;vertical-align:top;padding-top:9px;padding-right:18px;padding-bottom:9px;padding-left:18px;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n<tbody>\n<tr>\n<td align=\"center\" class=\"kl-button\" style=\"font-size:0px;padding:0px;word-break:break-word;\" vertical-align=\"middle\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"border-collapse:separate;line-height:100%;\">\n<tbody><tr>\n<td align=\"center\" bgcolor=\"#275E5E\" role=\"presentation\" style=\"border:none;border-radius:5px;color:#FFFFFF;cursor:auto;font-family:'Cabin', Geneva, Tahoma, Verdana, sans-serif;font-size:20px;font-style:Normal;font-weight:700;letter-spacing:0px;line-height:100%;mso-padding-alt:15px 15px 15px 15px;text-decoration:none;text-transform:none;background:#275E5E;\" valign=\"middle\">\n<a data-index=\"4\" href=\"https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_3\" style='color:#FFF; text-decoration:none; display:block; background:#275E5E; font-family:\"Cabin\", Geneva, Tahoma, Verdana, sans-serif; font-size:20px; font-style:Normal; font-weight:700; line-height:100%; letter-spacing:0; margin:0; text-transform:none; padding:15px 15px 15px 15px; mso-padding-alt:0; border-radius:5px' target=\"_blank\">\r\n              J'en profite\r\n            </a>\n</td>\n</tr>\n</tbody></table>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div class=\"mj-column-per-100 mj-outlook-group-fix component-wrapper\" style=\"font-size:0px;text-align:left;direction:ltr;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" width=\"100%\">\n<tbody>\n<tr>\n<td class=\"\" style=\"vertical-align:top;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n<tbody>\n<tr>\n<td style=\"background:#E2FBBC;font-size:0px;word-break:break-word;\">\n<div style=\"height:40px;line-height:40px;\">\u200a</div>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div class=\"mj-column-per-100 mj-outlook-group-fix component-wrapper\" style=\"font-size:0px;text-align:left;direction:ltr;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" width=\"100%\">\n<tbody>\n<tr>\n<td class=\"\" style=\"vertical-align:top;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n<tbody>\n<tr>\n<td style=\"background:#FFFFFF;font-size:0px;word-break:break-word;\">\n<div style=\"height:40px;line-height:40px;\">\u200a</div>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div class=\"mj-column-per-100 mj-outlook-group-fix component-wrapper\" style=\"font-size:0px;text-align:left;direction:ltr;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" width=\"100%\">\n<tbody>\n<tr>\n<td class=\"\" style=\"background-color:#FFFFFF;vertical-align:top;padding-top:9px;padding-right:18px;padding-bottom:9px;padding-left:18px;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n<tbody>\n<tr>\n<td align=\"left\" class=\"kl-text\" style=\"background:#FFFFFF;font-size:0px;padding:0px;padding-top:0px;padding-right:20px;padding-bottom:0px;padding-left:20px;word-break:break-word;\">\n<div style=\"font-family:'Helvetica Neue',Arial;font-size:14px;font-style:normal;font-weight:400;letter-spacing:0px;line-height:1.3;text-align:left;color:#222222;\"><div data-color=\"rgb(255, 255, 255)\" style=\"text-align: left; letter-spacing: normal; text-transform: none; color: rgb(13, 13, 12); background-color: rgb(255, 255, 255); font-family: Inter; font-size: 14px;\"><span style=\"color: rgb(177, 177, 177);\">*Pour toute souscription d'un abonnement HelloFresh avec une offre GreenPan airfryer entre le 21/12/2026 et le 28/02/2027 inclus, b\u00e9n\u00e9ficiez de 42 \u20ac minimum et jusqu'\u00e0 95 \u20ac de r\u00e9duction sur vos 5 premi\u00e8res Box r\u00e9partis comme suit : minimum 17 \u20ac offerts incluant les frais de livraison pour la Box 1, 10 \u20ac pour la Box 2, 5 \u20ac pour la Box 3 et la Box 4 et 15 \u20ac pour la Box 5. Le montant de la r\u00e9duction d\u00e9pend de la taille de la Box. Offre r\u00e9serv\u00e9e aux nouveaux clients et aux anciens clients ayant r\u00e9sili\u00e9 il y a plus de 52 semaines. Frais de livraison offerts pour la premi\u00e8re Box uniquement. Cette offre inclut \u00e9galement un airfryer GreenPan offert apr\u00e8s la r\u00e9ception de votre 5\u00e8me Box, \u00e0 condition que vous commandiez et receviez cette 5\u00e8me Box dans un d\u00e9lai de 10 semaines suivant votre souscription et au plus tard le 09/05/2027. Ces d\u00e9lais sont prolong\u00e9s de la dur\u00e9e de tout retard de livraison imputable \u00e0 HelloFresh ou au transporteur. L'envoi de votre airfryer n'est pas automatique : vous recevrez un code unique \u00e0 l'adresse mail associ\u00e9e \u00e0 votre compte HelloFresh pour commander votre cadeau sur le site de notre partenaire GreenPan, responsable de la livraison et du service apr\u00e8s-vente de l'airfryer. Ce code doit \u00eatre utilis\u00e9 au plus tard le 15/07/2027. Les clients ayant r\u00e9sili\u00e9 leur abonnement avant la r\u00e9ception de leur 5\u00e8me Box ne sont pas \u00e9ligibles \u00e0 l'airfryer offert. Offre valable dans la limite des stocks disponibles. L'abonnement HelloFresh est sans engagement de dur\u00e9e. Les abonn\u00e9.e.s HelloFresh ont jusqu'\u00e0 la date indiqu\u00e9e en haut de l'onglet \"Mon Menu\" (23h59) sur le site ou l'application HelloFresh pour modifier ou mettre en pause leur prochaine Box ou r\u00e9silier leur abonnement. Pour plus d'informations, veuillez consulter les conditions g\u00e9n\u00e9rales sur : </span><a data-index=\"5\" href=\"https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_4\" rel=\"noopener noreferrer nofollow\" style=\"color:rgb(177, 177, 177); text-decoration:none\" target=\"_blank\"><span style=\"color: rgb(177, 177, 177);\">www.hellofresh.fr/conditions-generales</span></a><span style=\"color: rgb(177, 177, 177);\">. Pour votre sant\u00e9, mangez au moins cinq fruits et l\u00e9gumes par jour (</span><a data-index=\"6\" href=\"https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_5\" rel=\"noopener noreferrer nofollow\" style=\"color:rgb(177, 177, 177); text-decoration:none\" target=\"_blank\"><span style=\"color: rgb(177, 177, 177);\">www.mangerbouger.fr</span></a><span style=\"color: rgb(177, 177, 177);\">).</span></div><div data-color=\"rgb(255, 255, 255)\" style=\"text-align: left; letter-spacing: normal; text-transform: none; color: rgb(13, 13, 12); background-color: rgb(255, 255, 255); font-family: Inter; font-size: 14px;\">\u200b</div></div>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div class=\"mj-column-per-100 mj-outlook-group-fix component-wrapper\" style=\"font-size:0px;text-align:left;direction:ltr;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" width=\"100%\">\n<tbody>\n<tr>\n<td class=\"\" style=\"vertical-align:top;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n<tbody>\n<tr>\n<td style=\"background:#FFFFFF;font-size:0px;word-break:break-word;\">\n<div style=\"height:40px;line-height:40px;\">\u200a</div>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div class=\"mj-column-per-100 mj-outlook-group-fix component-wrapper\" style=\"font-size:0px;text-align:left;direction:ltr;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" width=\"100%\">\n<tbody>\n<tr>\n<td class=\"\" style=\"vertical-align:top;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n<tbody>\n<tr><td style=\"color:#222222;font-family:'Helvetica Neue',Arial;font-size:14px;line-height:1.3;\"><img alt=\"\" height=\"1\" src=\"\" style=\"display:none !important;\" width=\"1\"/></td></tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div class=\"mj-column-per-100 mj-outlook-group-fix component-wrapper kl-text-table-layout\" style=\"font-size:0px;text-align:left;direction:ltr;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" width=\"100%\">\n<tbody>\n<tr>\n<td class=\"\" style=\"vertical-align:top;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n<tbody>\n<tr>\n<td align=\"left\" class=\"kl-text\" style=\"background:#FEF1E7;font-size:0px;padding:0px;padding-top:9px;padding-right:18px;padding-bottom:9px;padding-left:18px;word-break:break-word;\">\n<div style=\"font-family:'Helvetica Neue',Arial;font-size:14px;font-style:normal;font-weight:400;letter-spacing:0px;line-height:1.3;text-align:left;color:#222222;\"><div style=\"text-align: center;\"><span style=\"font-style: normal; font-family: Cabin, Geneva, Tahoma, Verdana, sans-serif;\"><span style=\"font-weight: 400;\">\u200bFait avec \u2764\ufe0f \u00e0 Nice\u00a0</span></span></div><div style=\"text-align: center;\"><span style=\"font-style: normal; font-family: Cabin, Geneva, Tahoma, Verdana, sans-serif;\"><span style=\"font-weight: 400;\">MieuxQueDesFleurs, Copyright 2015-2023</span></span></div><div style=\"text-align: center;\"><span style=\"font-style: normal; font-family: Cabin, Geneva, Tahoma, Verdana, sans-serif;\"><span style=\"font-weight: 400;\">2B rue de massingy Nice\u00a0</span></span></div><div style=\"text-align: center;\">\u00a0</div><p style=\"margin-bottom:0; margin-left:0; margin-right:0; margin-top:0; padding-bottom:0; text-align:center\"><span style=\"font-style: normal; color: rgb(130, 129, 129); font-family: Cabin, Geneva, Tahoma, Verdana, sans-serif; font-size: 10px;\"><span style=\"font-weight: 400;\">Vous ne souhaitez plus recevoir nos emails ?</span></span><span style=\"font-size: 10px; font-family: Cabin, Geneva, Tahoma, Verdana, sans-serif; font-style: normal; color: rgb(130, 129, 129); font-weight: 400;\"><a data-index=\"7\" href=\"http://HelloFresh, c'est quoi ?utm_source=Klaviyo&amp;utm_medium=flow&amp;utm_campaign=Hello%20Fresh%20-%20Campagne%20Insertion%20Panier%20-%20Janvier%202027%20%28W32Wb8%29&amp;_kx=F7OK-fxWTQBCgRr7w2cd8g.Qb2tyP\" rel=\"noopener noreferrer nofollow\" style=\"color:#4685d3; text-decoration:underline\" target=\"_blank\"><span> Vous pouvez vous d\u00e9sinscrire ici.</span></a></span></p></div>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<div class=\"mj-column-per-100 mj-outlook-group-fix component-wrapper\" style=\"font-size:0px;text-align:left;direction:ltr;vertical-align:top;width:100%;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"width:100%;\" width=\"100%\">\n<tbody>\n<tr>\n<td class=\"\" style=\"vertical-align:top;padding-top:0px;padding-right:0px;padding-bottom:0px;padding-left:0px;\">\n<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" role=\"presentation\" style=\"\" width=\"100%\">\n<tbody>\n<tr>\n<td style=\"background:#FEF1E7;font-size:0px;word-break:break-word;\">\n<div style=\"height:20px;line-height:20px;\">\u200a</div>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n</div>\n<!--[if true]></td><![endif]-->\n</div>\n<!--[if true]></tr></table><![endif]-->\n</div>\n<!--[if mso | IE]></table><![endif]-->\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<!--[if mso | IE]></td></tr></table></table><![endif]-->\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n<!--[if mso | IE]></td></tr></table><![endif]-->\n</td>\n</tr>\n</tbody>\n</table>\n</div>\n</div>\n<!-- TRACKING_PIXEL_BOTTOM -->\n<center>\n<br/><br/><br/><br/><br/>\n<table align=\"center\" style=\"text-align:center;background:#fafafa;width:100%;\" width=\"100%\">\n<tbody><tr>\n<td align=\"center\" style=\"color:#444;font-family:Helvetica,Arial,sans-serif;font-size:12px;line-height:110%;padding:20px 0;text-align:center;\" valign=\"top\">\r\n            You received this email from Mieux Que Des Fleurs.<br/>\r\n            If you would like to unsubscribe, <a class=\"unsubscribe-link\" clicktracking=\"off\" data-index=\"8\" href=\"http://manage.kmail-lists.com/subscriptions/placeholder\" style=\"color:#4685d3;font-weight:normal;text-decoration:underline;\">click here</a>.\r\n        </td>\n</tr>\n</tbody></table>\n</center>\n<img alt=\"\" border=\"0\" height=\"1\" src=\"\" style=\"display:none !important;\" width=\"1\"/></body></html>";
+        const emailLinks = [{"index": 1, "txt": "", "original_url": "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_0", "final_url": "https://www.hellofresh.fr/pages/value-messaging?c=MQDFAF27&utm_source=Mieux_Que_Des_Fleurs&utm_medium=gwp&utm_campaign=Mieux_Que_Des_Fleurs_partnerships&vs_campaign_id=49a83960-0788-4fd9-8f98-ff2ce4719359&discount_comm_id=f628ff9e-be8d-4340-8073-cb3c833e6f12", "domain": "ctrk.klclick.com", "is_tracking": false, "is_secure": true, "is_dev": false, "redirect_chain": [{"status": 302, "url": "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_0"}, {"status": 302, "url": "https://gtinsi.de/6ab23e5d6cf7d?utm_source=Klaviyo&utm_medium=flow&utm_campaign=Hello%20Fresh%20-%20Campagne%20Insertion%20Panier%20-%20Janvier%202027%20%28W32Wb8%29&_kx=F7OK-fxWTQBCgRr7w2cd8g.Qb2tyP"}, {"status": 200, "url": "https://www.hellofresh.fr/pages/value-messaging?c=MQDFAF27&utm_source=Mieux_Que_Des_Fleurs&utm_medium=gwp&utm_campaign=Mieux_Que_Des_Fleurs_partnerships&vs_campaign_id=49a83960-0788-4fd9-8f98-ff2ce4719359&discount_comm_id=f628ff9e-be8d-4340-8073-cb3c833e6f12"}], "audit_date": "2026-12-15 11:08:04"}, {"index": 2, "txt": "J'en profite", "original_url": "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_1", "final_url": "https://www.hellofresh.fr/pages/value-messaging?c=MQDFAF27&utm_source=Mieux_Que_Des_Fleurs&utm_medium=gwp&utm_campaign=Mieux_Que_Des_Fleurs_partnerships&vs_campaign_id=49a83960-0788-4fd9-8f98-ff2ce4719359&discount_comm_id=f628ff9e-be8d-4340-8073-cb3c833e6f12", "domain": "ctrk.klclick.com", "is_tracking": false, "is_secure": true, "is_dev": false, "redirect_chain": [{"status": 302, "url": "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_1"}, {"status": 302, "url": "https://gtinsi.de/6ab23e5d6cf7d?utm_source=Klaviyo&utm_medium=flow&utm_campaign=Hello%20Fresh%20-%20Campagne%20Insertion%20Panier%20-%20Janvier%202027%20%28W32Wb8%29&_kx=F7OK-fxWTQBCgRr7w2cd8g.Qb2tyP"}, {"status": 200, "url": "https://www.hellofresh.fr/pages/value-messaging?c=MQDFAF27&utm_source=Mieux_Que_Des_Fleurs&utm_medium=gwp&utm_campaign=Mieux_Que_Des_Fleurs_partnerships&vs_campaign_id=49a83960-0788-4fd9-8f98-ff2ce4719359&discount_comm_id=f628ff9e-be8d-4340-8073-cb3c833e6f12"}], "audit_date": "2026-12-15 11:08:04"}, {"index": 3, "txt": "ce lien", "original_url": "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_2", "final_url": "https://www.hellofresh.fr/pages/value-messaging?c=MQDFAF27&utm_source=Mieux_Que_Des_Fleurs&utm_medium=gwp&utm_campaign=Mieux_Que_Des_Fleurs_partnerships&vs_campaign_id=49a83960-0788-4fd9-8f98-ff2ce4719359&discount_comm_id=f628ff9e-be8d-4340-8073-cb3c833e6f12", "domain": "ctrk.klclick.com", "is_tracking": false, "is_secure": true, "is_dev": false, "redirect_chain": [{"status": 302, "url": "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_2"}, {"status": 302, "url": "https://gtinsi.de/6ab23e5d6cf7d?utm_source=Klaviyo&utm_medium=flow&utm_campaign=Hello%20Fresh%20-%20Campagne%20Insertion%20Panier%20-%20Janvier%202027%20%28W32Wb8%29&_kx=F7OK-fxWTQBCgRr7w2cd8g.Qb2tyP"}, {"status": 200, "url": "https://www.hellofresh.fr/pages/value-messaging?c=MQDFAF27&utm_source=Mieux_Que_Des_Fleurs&utm_medium=gwp&utm_campaign=Mieux_Que_Des_Fleurs_partnerships&vs_campaign_id=49a83960-0788-4fd9-8f98-ff2ce4719359&discount_comm_id=f628ff9e-be8d-4340-8073-cb3c833e6f12"}], "audit_date": "2026-12-15 11:08:04"}, {"index": 4, "txt": "J'en profite", "original_url": "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_3", "final_url": "https://www.hellofresh.fr/pages/value-messaging?c=MQDFAF27&utm_source=Mieux_Que_Des_Fleurs&utm_medium=gwp&utm_campaign=Mieux_Que_Des_Fleurs_partnerships&vs_campaign_id=49a83960-0788-4fd9-8f98-ff2ce4719359&discount_comm_id=f628ff9e-be8d-4340-8073-cb3c833e6f12", "domain": "ctrk.klclick.com", "is_tracking": false, "is_secure": true, "is_dev": false, "redirect_chain": [{"status": 302, "url": "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_3"}, {"status": 302, "url": "https://gtinsi.de/6ab23e5d6cf7d?utm_source=Klaviyo&utm_medium=flow&utm_campaign=Hello%20Fresh%20-%20Campagne%20Insertion%20Panier%20-%20Janvier%202027%20%28W32Wb8%29&_kx=F7OK-fxWTQBCgRr7w2cd8g.Qb2tyP"}, {"status": 200, "url": "https://www.hellofresh.fr/pages/value-messaging?c=MQDFAF27&utm_source=Mieux_Que_Des_Fleurs&utm_medium=gwp&utm_campaign=Mieux_Que_Des_Fleurs_partnerships&vs_campaign_id=49a83960-0788-4fd9-8f98-ff2ce4719359&discount_comm_id=f628ff9e-be8d-4340-8073-cb3c833e6f12"}], "audit_date": "2026-12-15 11:08:04"}, {"index": 5, "txt": "www.hellofresh.fr/conditions-generales", "original_url": "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_4", "final_url": "https://www.hellofresh.fr/about/termes-et-conditions?utm_source=Klaviyo&utm_medium=flow&utm_campaign=Hello%20Fresh%20-%20Campagne%20Insertion%20Panier%20-%20Janvier%202027%20%28W32Wb8%29&_kx=F7OK-fxWTQBCgRr7w2cd8g.Qb2tyP", "domain": "ctrk.klclick.com", "is_tracking": false, "is_secure": true, "is_dev": false, "redirect_chain": [{"status": 302, "url": "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_4"}, {"status": 301, "url": "http://www.hellofresh.fr/conditions-generales?utm_source=Klaviyo&utm_medium=flow&utm_campaign=Hello%20Fresh%20-%20Campagne%20Insertion%20Panier%20-%20Janvier%202027%20%28W32Wb8%29&_kx=F7OK-fxWTQBCgRr7w2cd8g.Qb2tyP"}, {"status": 301, "url": "https://www.hellofresh.fr/conditions-generales?utm_source=Klaviyo&utm_medium=flow&utm_campaign=Hello%20Fresh%20-%20Campagne%20Insertion%20Panier%20-%20Janvier%202027%20%28W32Wb8%29&_kx=F7OK-fxWTQBCgRr7w2cd8g.Qb2tyP"}, {"status": 200, "url": "https://www.hellofresh.fr/about/termes-et-conditions?utm_source=Klaviyo&utm_medium=flow&utm_campaign=Hello%20Fresh%20-%20Campagne%20Insertion%20Panier%20-%20Janvier%202027%20%28W32Wb8%29&_kx=F7OK-fxWTQBCgRr7w2cd8g.Qb2tyP"}], "audit_date": "2026-12-15 11:08:04"}, {"index": 6, "txt": "www.mangerbouger.fr", "original_url": "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_5", "final_url": "https://www.mangerbouger.fr/?utm_source=Klaviyo&utm_medium=flow&utm_campaign=Hello%20Fresh%20-%20Campagne%20Insertion%20Panier%20-%20Janvier%202027%20%28W32Wb8%29&_kx=F7OK-fxWTQBCgRr7w2cd8g.Qb2tyP", "domain": "ctrk.klclick.com", "is_tracking": false, "is_secure": true, "is_dev": false, "redirect_chain": [{"status": 302, "url": "https://ctrk.klclick.com/l/01M9WJ0N7Y6304AYBBZNGYCN9X_5"}, {"status": 301, "url": "http://www.mangerbouger.fr?utm_source=Klaviyo&utm_medium=flow&utm_campaign=Hello%20Fresh%20-%20Campagne%20Insertion%20Panier%20-%20Janvier%202027%20%28W32Wb8%29&_kx=F7OK-fxWTQBCgRr7w2cd8g.Qb2tyP"}, {"status": 200, "url": "https://www.mangerbouger.fr/?utm_source=Klaviyo&utm_medium=flow&utm_campaign=Hello%20Fresh%20-%20Campagne%20Insertion%20Panier%20-%20Janvier%202027%20%28W32Wb8%29&_kx=F7OK-fxWTQBCgRr7w2cd8g.Qb2tyP"}], "audit_date": "2026-12-15 11:08:04"}, {"index": 7, "txt": "Vous pouvez vous d\u00e9sinscrire ici.", "original_url": "http://HelloFresh, c'est quoi ?utm_source=Klaviyo&utm_medium=flow&utm_campaign=Hello%20Fresh%20-%20Campagne%20Insertion%20Panier%20-%20Janvier%202027%20%28W32Wb8%29&_kx=F7OK-fxWTQBCgRr7w2cd8g.Qb2tyP", "final_url": "http://HelloFresh, c'est quoi ?utm_source=Klaviyo&utm_medium=flow&utm_campaign=Hello%20Fresh%20-%20Campagne%20Insertion%20Panier%20-%20Janvier%202027%20%28W32Wb8%29&_kx=F7OK-fxWTQBCgRr7w2cd8g.Qb2tyP", "domain": "HelloFresh, c'est quoi ", "is_tracking": false, "is_secure": false, "is_dev": false, "redirect_chain": [{"status": "Error", "url": "http://HelloFresh, c'est quoi ?utm_source=Klaviyo&utm_medium=flow&utm_campaign=Hello%20Fresh%20-%20Campagne%20Insertion%20Panier%20-%20Janvier%202027%20%28W32Wb8%29&_kx=F7OK-fxWTQBCgRr7w2cd8g.Qb2tyP"}], "audit_date": "2026-12-15 11:08:04"}, {"index": 8, "txt": "click here", "original_url": "http://manage.kmail-lists.com/subscriptions/placeholder", "final_url": "https://manage.kmail-lists.com/subscriptions/placeholder", "domain": "manage.kmail-lists.com", "is_tracking": false, "is_secure": false, "is_dev": false, "redirect_chain": [{"status": 301, "url": "http://manage.kmail-lists.com/subscriptions/placeholder"}, {"status": 200, "url": "https://manage.kmail-lists.com/subscriptions/placeholder"}], "audit_date": "2026-12-15 11:08:04"}];
+        const frame = document.getElementById('emailFrame');
+        let linksHighlighted = false;
+        let overlayElements = [];
+        let lastHighlightedIdx = null;
+        let spotlightTimeout = null;
+
+        function showTab(name) {
+            document.querySelectorAll('.tab-pane').forEach(p => p.style.display = 'none');
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            document.getElementById('tab-' + name).style.display = 'block';
+            document.querySelector(`.tab-btn[data-tab="${name}"]`).classList.add('active');
+        }
+
+        function toggleExpand(card) {
+            card.classList.toggle('expanded');
+        }
+
+        function init() {
+            const doc = frame.contentDocument;
+            doc.open();
+            doc.write(content);
+            doc.close();
+
+            const style = doc.createElement('style');
+            style.innerHTML = `
+                :root {
+                    --spotlight-dim: rgba(0, 0, 0, 0.6);
+                    --spotlight-glow: #50FA7B;
+                }
+                [data-theme="dark"] {
+                    /* In Dark Mode (Inverted), we want the dimming to be light so it inverts to dark */
+                    --spotlight-dim: rgba(255, 255, 255, 0.7);
+                    /* And we use the complement of green so it inverts back to green */
+                    --spotlight-glow: #AF0584;
+                }
+                body { margin: 0; font-family: sans-serif; background: #fff; position: relative; }
+                .link-outline {
+                    outline: 2px solid #8BE9FD !important; /* Cyan */
+                    outline-offset: 1px !important;
+                    transition: outline 0.2s ease;
+                }
+                .link-highlight-pulse {
+                    animation: link-pulse 2s infinite;
+                }
+                @keyframes link-pulse {
+                    0% { outline-color: #8BE9FD; outline-width: 2px; }
+                    50% { outline-color: #BD93F9; outline-width: 4px; outline-offset: 3px; }
+                    100% { outline-color: #8BE9FD; outline-width: 2px; }
+                }
+                .link-flash-spotlight {
+                    position: relative !important;
+                    z-index: 2147483647 !important;
+                    outline: 8px solid var(--spotlight-glow) !important;
+                    outline-offset: 4px !important;
+                    box-shadow: 0 0 0 10000px var(--spotlight-dim), 0 0 40px var(--spotlight-glow) !important;
+                    background-color: rgba(255, 255, 255, 1) !important;
+                    color: #282a36 !important;
+                }
+            `;
+            doc.head.appendChild(style);
+
+            const theme = localStorage.getItem('theme') || 'light';
+            if (theme === 'dark') applyTheme('dark');
+        }
+
+        function setMode(mode) {
+            const frameEl = document.getElementById('deviceFrame');
+            const iframeEl = document.getElementById('emailFrame');
+
+            document.querySelectorAll('.device-btn').forEach(b => b.classList.remove('active'));
+            const btn = document.querySelector(`.device-btn[onclick*="${mode}"]`);
+            if (btn) btn.classList.add('active');
+
+            // Remove/add scrollbar class
+            if (mode === 'mobile') {
+                frameEl.style.maxWidth = '375px';
+                iframeEl.classList.add('no-scrollbar');
+            } else if (mode === 'tablet') {
+                frameEl.style.maxWidth = '600px';
+                iframeEl.classList.add('no-scrollbar');
+            } else {
+                frameEl.style.maxWidth = '800px';
+                iframeEl.classList.remove('no-scrollbar');
+            }
+
+            // Update overlays if visible
+            if (linksHighlighted) {
+                setTimeout(updateOverlays, 150);
+            }
+        }
+
+        function highlightLink(idx) {
+            const doc = frame.contentDocument;
+            const link = doc.querySelector(`[data-index="${idx}"]`);
+            if (link) {
+                // Toggle Logic: If clicking the same link again, remove highlight
+                if (lastHighlightedIdx === idx) {
+                    doc.querySelectorAll('.link-flash-spotlight').forEach(el => el.classList.remove('link-flash-spotlight'));
+                    if (!linksHighlighted) {
+                        link.classList.remove('link-outline');
+                    }
+                    lastHighlightedIdx = null;
+                    if (spotlightTimeout) clearTimeout(spotlightTimeout);
+                    return;
+                }
+
+                lastHighlightedIdx = idx;
+
+                // Ensure it's scrolled into view
+                link.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+                // Remove existing flash/spotlight from others
+                doc.querySelectorAll('.link-flash-spotlight').forEach(el => el.classList.remove('link-flash-spotlight'));
+
+                // Add spotlight class (this dims the rest of the iframe via large box-shadow)
+                link.classList.add('link-flash-spotlight');
+
+                // If Show Links is off, temporarily show this one's overlay/outline
+                const wasHighlighted = linksHighlighted;
+                if (!wasHighlighted) {
+                    link.classList.add('link-outline');
+                }
+
+                if (spotlightTimeout) clearTimeout(spotlightTimeout);
+                spotlightTimeout = setTimeout(() => {
+                    link.classList.remove('link-flash-spotlight');
+                    if (!wasHighlighted) {
+                        link.classList.remove('link-outline');
+                    }
+                    if (lastHighlightedIdx === idx) lastHighlightedIdx = null;
+                }, 4000); // 4 seconds spotlight
+            }
+        }
+
+        function toggleHighlightLinks() {
+            linksHighlighted = !linksHighlighted;
+            const btn = document.getElementById('highlightBtnText');
+            btn.textContent = linksHighlighted ? 'Hide Links' : 'Show Links';
+
+            if (linksHighlighted) {
+                createOverlays();
+            } else {
+                removeOverlays();
+            }
+        }
+
+        function createOverlays() {
+            removeOverlays();
+            const doc = frame.contentDocument;
+            const links = doc.querySelectorAll('[data-index]');
+            const container = document.getElementById('linkOverlays');
+            const frameRect = frame.getBoundingClientRect();
+
+            links.forEach(link => {
+                const idx = link.getAttribute('data-index');
+                let rect = link.getBoundingClientRect();
+
+                // Advanced Dimension Check: If element is "empty" or "inline-collapsed", check children or use parent
+                if (rect.width <= 2 || rect.height <= 2) {
+                    const children = link.querySelectorAll('img, table, div, span, p');
+                    let found = false;
+                    for (let child of children) {
+                        const childRect = child.getBoundingClientRect();
+                        if (childRect.width > 2 && childRect.height > 2) {
+                            rect = childRect;
+                            found = true;
+                            break;
+                        }
+                    }
+                    // If still no size, it might be a text-only link that is display: inline
+                    // Try to get a range client rect if possible
+                    if (!found) {
+                        try {
+                            const range = doc.createRange();
+                            range.selectNodeContents(link);
+                            const rangeRect = range.getBoundingClientRect();
+                            if (rangeRect.width > 0) {
+                                rect = rangeRect;
+                            }
+                        } catch (e) {
+                            console.warn("Could not calculate range rect for link", idx);
+                        }
+                    }
+                }
+
+                // Final safety skip
+                if (rect.width === 0 || rect.height === 0) return;
+
+                // Clipping Logic: Only show badge if link is at least partially visible in iframe viewport
+                // rect is relative to iframe viewport
+                const iframeHeight = frame.clientHeight;
+                const iframeWidth = frame.clientWidth;
+
+                // If the link is fully out of view, skip it
+                if (rect.bottom < 0 || rect.top > iframeHeight || rect.right < 0 || rect.left > iframeWidth) {
+                    return;
+                }
+
+                // Create overlay badge
+                const badge = document.createElement('div');
+                badge.className = 'link-overlay-badge';
+                badge.textContent = idx;
+
+                // Position badge: top-right calculation relative to main window
+                let badgeX, badgeY;
+                if (rect.width < 15) {
+                    badgeX = frameRect.left + rect.left + (rect.width / 2) - 10;
+                    badgeY = frameRect.top + rect.top - 20;
+                } else {
+                    badgeX = frameRect.left + rect.left + rect.width - 6;
+                    badgeY = frameRect.top + rect.top - 12;
+                }
+
+                // Ensure the badge itself is clipped by the frame boundaries
+                // (e.g. don't let it overlap the header if the link is at the very top edge)
+                if (badgeY < frameRect.top) {
+                    // If the link is partially visible at top but badge would be outside,
+                    // we can either hide it or stick it to the edge. Let's hide for clean look.
+                    return;
+                }
+                if (badgeY > frameRect.bottom - 20) {
+                    return;
+                }
+
+                badge.style.cssText = `
+                    position: fixed;
+                    left: ${badgeX}px;
+                    top: ${badgeY}px;
+                    background: #6AE7C8;
+                    color: #0C0D10;
+                    font-size: 11px;
+                    font-weight: 800;
+                    padding: 0px 6px;
+                    min-width: 20px;
+                    height: 20px;
+                    line-height: 20px;
+                    border-radius: 10px;
+                    font-family: 'Inter', sans-serif;
+                    z-index: 1000;
+                    box-shadow: 0 3px 6px rgba(0,0,0,0.5), 0 0 0 2px rgba(255,255,255,0.8);
+                    text-align: center;
+                    border: none;
+                    pointer-events: none;
+                    opacity: 1;
+                    transition: transform 0.2s ease;
+                `;
+                container.appendChild(badge);
+                overlayElements.push(badge);
+
+                // Add highlight to link in iframe
+                link.classList.add('link-outline');
+                link.classList.add('link-highlight-pulse');
+            });
+        }
+
+        function removeOverlays() {
+            const container = document.getElementById('linkOverlays');
+            container.innerHTML = '';
+            overlayElements = [];
+
+            // Remove outlines from iframe links
+            const doc = frame.contentDocument;
+            if (doc) {
+                const links = doc.querySelectorAll('[data-index]');
+                links.forEach(link => {
+                    link.classList.remove('link-outline');
+                    link.classList.remove('link-highlight-pulse');
+                    link.classList.remove('link-flash-spotlight');
+                });
+            }
+        }
+
+        function updateOverlays() {
+            if (linksHighlighted) {
+                createOverlays();
+            }
+        }
+
+        // Update overlays logic
+        frame.addEventListener('load', () => {
+            let rafPending = false;
+            frame.contentWindow.addEventListener('scroll', () => {
+                if (linksHighlighted && !rafPending) {
+                    rafPending = true;
+                    requestAnimationFrame(() => {
+                        updateOverlays();
+                        rafPending = false;
+                    });
+                }
+            });
+            frame.contentWindow.addEventListener('resize', () => {
+                if (linksHighlighted) updateOverlays();
+            });
+        });
+
+
+
+        function copyLink(btn, url) {
+            navigator.clipboard.writeText(url).then(() => {
+                const originalHtml = btn.innerHTML;
+                // Temporarily show checkmark
+                btn.innerHTML = '<span style="color: var(--accent-green); font-weight: bold;">✓</span>';
+                btn.classList.add('copy-success');
+
+                setTimeout(() => {
+                    btn.innerHTML = originalHtml;
+                    btn.classList.remove('copy-success');
+                }, 1500);
+            });
+        }
+
+        async function runAudit(btn, url, index) {
+            // Find parent elements
+            const cardBody = btn.closest('.card-v2-body');
+            const logContainer = cardBody.querySelector('.audit-log-container');
+            const timeline = logContainer.querySelector('.audit-timeline');
+            const statusText = logContainer.querySelector('.audit-status-text');
+            const linkData = emailLinks.find(l => l.index === index);
+
+            // Disable button during audit
+            btn.disabled = true;
+            const originalTitle = btn.title;
+            btn.title = 'Auditing...';
+
+            // Reset UI
+            logContainer.classList.add('active');
+            timeline.innerHTML = '';
+            statusText.innerHTML = 'Initiating Audit...';
+            statusText.className = 'audit-status-text text-yellow';
+
+            // Allow animation
+            await new Promise(r => setTimeout(r, 300));
+
+            try {
+                if (linkData && linkData.redirect_chain && linkData.redirect_chain.length > 0) {
+                    const auditDateStr = linkData.audit_date ? `<br><small style="opacity: 0.7; font-size: 0.8em;">Audit: ${linkData.audit_date}</small>` : '';
+                    statusText.innerHTML = 'Analyzing Redirection Chain...' + auditDateStr;
+
+                    let containsGtinsi = false;
+                    for (let i = 0; i < linkData.redirect_chain.length; i++) {
+                        const step = linkData.redirect_chain[i];
+                        const isLast = i === linkData.redirect_chain.length - 1;
+                        const isGtinsi = step.url && step.url.includes('gtinsi.de');
+                        if (isGtinsi) containsGtinsi = true;
+
+                        const stepClass = isGtinsi ? 'audit-step highlighted' : 'audit-step';
+
+                        // Display the step
+                        if (!isLast) {
+                            // It's a redirect step
+                            const nextStep = linkData.redirect_chain[i + 1];
+                            timeline.innerHTML += `<div class="${stepClass}"><strong>${step.status}</strong> &rarr; ${nextStep.url}</div>`;
+                        } else {
+                            // It's the final destination
+                            const statusColor = (step.status === 200) ? 'text-green' : (step.status >= 400 || step.status === 'Error' || step.status === 'Timeout' ? 'text-red' : 'text-cyan');
+                            const statusIcon = (step.status === 200) ? 'final' : (step.status >= 400 || step.status === 'Error' || step.status === 'Timeout' ? 'error' : '');
+
+                            timeline.innerHTML += `<div class="audit-step ${statusIcon}"><strong>${step.status || 'Done'}</strong> &bull; ${step.url}</div>`;
+
+                            // Update status text
+                            if (step.status === 200) {
+                                statusText.innerHTML = containsGtinsi ? 'Verification Complete (GTINSI Detected)' : 'Verification Complete';
+                            } else if (step.status === 'Timeout') {
+                                statusText.innerHTML = 'Request Timed Out';
+                            } else if (step.status >= 400 || step.status === 'Error') {
+                                statusText.innerHTML = 'Audit Finished (Error Found)';
+                            } else {
+                                statusText.innerHTML = 'Audit Finished';
+                            }
+
+                            statusText.className = `audit-status-text ${statusColor}`;
+                            btn.style.color = (step.status === 200) ? 'var(--accent-green)' : (step.status >= 400 || step.status === 'Error' || step.status === 'Timeout' ? 'var(--accent-red)' : 'var(--accent-cyan)');
+                        }
+                        await new Promise(r => setTimeout(r, 400));
+                    }
+                } else {
+                    // Fallback for archives created before this feature or if resolution failed
+                    timeline.innerHTML += `<div class="audit-step"><strong>INFO</strong> Pre-calculated redirect data missing.</div>`;
+                    timeline.innerHTML += `<div class="audit-step"><strong>URL</strong> ${url}</div>`;
+                    await new Promise(r => setTimeout(r, 600));
+                    timeline.innerHTML += `<div class="audit-step final"><strong>ACTION</strong> Please re-archive this email to enable full redirect auditing.</div>`;
+                    statusText.innerHTML = 'Direct Link Check';
+                    statusText.className = 'audit-status-text text-yellow';
+                    btn.style.color = 'var(--accent-yellow)';
+                }
+
+            } catch (e) {
+                console.error("Audit error:", e);
+                statusText.innerHTML = 'Analysis Error';
+                statusText.className = 'audit-status-text text-red';
+            } finally {
+                btn.disabled = false;
+                btn.title = originalTitle;
+            }
+        }
+
+        async function downloadEmailZip() {
+            try {
+                const zip = new JSZip();
+                const subject = "[PREVIEW] Votre offre : Jusqu&#39;à -95 € + 1 airfryer offert !*".replace(/[^a-z0-9]/gi, '_').toLowerCase();
+                const timestamp = new Date().toISOString().split('T')[0];
+                const zipFilename = `${subject}_${timestamp}.zip`;
+
+                // Get all images from the current directory
+                const currentPath = window.location.pathname;
+                const emailDir = currentPath.substring(0, currentPath.lastIndexOf('/'));
+
+                // Find all image references in the HTML
+                const doc = frame.contentDocument;
+                const images = doc.querySelectorAll('img[src]');
+
+                // Create a folder for images
+                const imgFolder = zip.folder("images");
+
+                // Download each image and track the mapping
+                let downloadCount = 0;
+                const imagePromises = [];
+                const imageMapping = new Map(); // old path -> new path
+
+                images.forEach((img, index) => {
+                    const imgSrc = img.getAttribute('src');
+                    if (imgSrc && !imgSrc.startsWith('data:') && !imgSrc.startsWith('http')) {
+                        // It's a local image
+                        const imgPath = emailDir + '/' + imgSrc;
+                        const imgFilename = imgSrc.split('/').pop();
+
+                        // Store the mapping: old src -> new path in zip
+                        imageMapping.set(imgSrc, 'images/' + imgFilename);
+
+                        const promise = fetch(imgPath)
+                            .then(response => {
+                                if (response.ok) {
+                                    return response.blob();
+                                }
+                                throw new Error(`Failed to fetch ${imgFilename}`);
+                            })
+                            .then(blob => {
+                                imgFolder.file(imgFilename, blob);
+                                downloadCount++;
+                            })
+                            .catch(err => {
+                                console.warn(`Could not download ${imgFilename}:`, err);
+                            });
+
+                        imagePromises.push(promise);
+                    }
+                });
+
+                // Wait for all images to be added
+                await Promise.all(imagePromises);
+
+                // Fix image paths in HTML content
+                let fixedHtml = content;
+                imageMapping.forEach((newPath, oldPath) => {
+                    // Replace all occurrences of the old path with the new path
+                    const regex = new RegExp(oldPath.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'g');
+                    fixedHtml = fixedHtml.replace(regex, newPath);
+                });
+
+                // Add HTML content with fixed paths
+                zip.file("email.html", fixedHtml);
+
+                // Generate zip file
+                const blob = await zip.generateAsync({ type: "blob" });
+
+                // Create download link
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = zipFilename;
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+
+                console.log(`Downloaded ${downloadCount} images and HTML as ${zipFilename}`);
+            } catch (error) {
+                console.error('Error creating zip file:', error);
+                alert('Failed to create download. Please try again.');
+            }
+        }
+
+        function toggleMobileSidebar() {
+            const sidebar = document.querySelector('.viewer-sidebar');
+            sidebar.classList.toggle('sidebar-open');
+        }
+
+        let activeLinkFilter = 'all';
+        function filterLinks(type) {
+            activeLinkFilter = type;
+            document.querySelectorAll('.lf-chip').forEach(c => c.classList.remove('active'));
+            document.querySelector(`.lf-chip[onclick*="'${type}'"]`).classList.add('active');
+            document.querySelectorAll('#tab-links .link-card-v2').forEach(card => {
+                const hasTracking = card.querySelector('.tag-tracking');
+                const hasHttp = card.querySelector('.tag-unsecure');
+                const show = type === 'all'
+                    || (type === 'tracking' && hasTracking)
+                    || (type === 'http' && hasHttp);
+                card.style.display = show ? '' : 'none';
+            });
+        }
+
+        function toggleShortcuts() {
+            const p = document.getElementById('shortcutPanel');
+            p.style.display = p.style.display === 'none' ? 'block' : 'none';
+        }
+
+        document.addEventListener('click', e => {
+            const p = document.getElementById('shortcutPanel');
+            const btn = document.getElementById('shortcutBtn');
+            if (p && p.style.display !== 'none' && !p.contains(e.target) && !btn.contains(e.target)) {
+                p.style.display = 'none';
+            }
+        });
+
+        // Keyboard navigation
+        document.addEventListener('keydown', (e) => {
+            if (e.key === '1') setMode('mobile');
+            if (e.key === '2') setMode('tablet');
+            if (e.key === '3') setMode('desktop');
+            if (e.key === 't' || e.key === 'T') toggleTheme();
+            if (e.key === 'h' || e.key === 'H') toggleHighlightLinks();
+            if (e.key === 'd' || e.key === 'D') downloadEmailZip();
+            if (e.key === '?') toggleShortcuts();
+
+            // Scroll iframe with arrows
+            if (e.key === 'ArrowDown') frame.contentWindow.scrollBy(0, 150);
+            if (e.key === 'ArrowUp') frame.contentWindow.scrollBy(0, -150);
+        });
+
+        init();
+    </script>
+</body>
+
+</html>
